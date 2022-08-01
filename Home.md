@@ -5,7 +5,7 @@
 * 팀 구성 :  
     -  Front-end(React) 2명 - 이천희, 유승연
     -  Back-end(Node.js) 4명 - 우재영, 유승재, 김주혁, 윤형진
-    -  Designer 1명 - 안나정
+    -  Designer 1명 - 김나정
 
 * 진행 기간 : 22.06.24 - 22.08.05
 * Github repository
