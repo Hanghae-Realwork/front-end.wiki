@@ -20,6 +20,7 @@
     -  역할 : 와이어 프레임 및 레이아웃 구성 전반, UI 및 UX 구성 전반, 프로젝트 작성 페이지 CRUD, 프로젝트 검색 기능, 팀원 검색 기능, 화상채팅/채팅 UI 구현, 마이페이지 구성 전반 등
 * 유승연
     -  github : [https://github.com/qoqomi](https://github.com/qoqomi)
+    -  notion : [실전프로젝트의 여정이 궁금하다면?](https://bubble-dove-10c.notion.site/08dcb6ab97bf441c98a563036b59f72f?v=9fd814d734c44d20a8ff9cb7092d0ab1)
     -  역할 : 팀원 등록 작성 페이지 CRUD,로그인/회원가입/회원 탈퇴 및 벨리데이션, 프로젝트 인터뷰 예약 기능, 인터뷰 예약 현황 UI, 프로젝트 매칭 기능, 사진 업로드 및 수정 기능, 마이페이지 기능 전반 등
 ## 프론트엔드 구조 
 <p>
