@@ -13,8 +13,11 @@
  * Credentialed Request
     - 기본적으로 브라우저가 제공하는 비동기 리소스 요청 API인 XMLHttpRequest 객체나 fetch API는 별도의 옵션 없이 브라우저의 쿠키 정보나 인증과 관련된 헤더를 함부로 요청에 담지 않습니다. 이때 요청에 인증과 관련된 정보를 담을 수 있게 해주는 옵션이 바로 credentials 옵션입니다.
     - 이 후 서버가 이 요청에 대한 응답을 할 때 응답 헤더의 `Access-Control-Allow-Origin `이라는 값에 사용하는 주소값을 지정해 리소스를 접근하는 허용된 출처를 정확히 밝혀주었습니다. 
-`const api = axios.create({
-  `baseURL: "https://현재주소/",
+ * HTTPS 도메인 설정
+   - https의 설정이 클라이언트와 서버가 일치하지 않았던 점을 보완하였습니다.
+```js
+const api = axios.create({
+  baseURL: "https://현재주소/",
   headers: {
     "Access-Control-Allow-Origin": "https://현재주소/",
     "content-type": "application/json;charset=UTF-8",
@@ -22,6 +25,9 @@
   },
   withCredentials: true,
   credentials: "include",
-});`
-Axios의 Header에 ‘credential’로 설정을 확인하고 클라이언트 CORS 설정 후, 서버의 도메인 주소를 등록함
-- [BE] _ CORS의 ‘credential:true’와 크로스 도메인 간, cookie 정책이 ‘sameSite:’none’, secure:true’이기 때문에 서버와 클라이언트간 https를 통해 쿠키를 전달함
+});
+```
+
+### [BE]
+- CORS의 ‘credential:true’와 크로스 도메인 간, cookie 정책이 ‘sameSite:’none’, secure:true’이기 때문에 서버와 클라이언트간 https를 통해 쿠키를 전달함
+
