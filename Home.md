@@ -1,4 +1,4 @@
-<a align="center" href="https://rendev99.com">![KakaoTalk_Photo_2022-08-01-10-40-41](https://user-images.githubusercontent.com/103410051/182056537-68c6094d-7ac2-4679-9ffd-b8ea9848ce86.png)</a>
+<a align="center" href="https://rendev99.com">![KakaoTalk_Photo_2022-08-01-20-41-56](https://user-images.githubusercontent.com/103410051/182140573-62a62e72-15f0-4ab4-8297-2f082b8af344.png)</a>
 <br/>
 ***
 사람과 아이디어의 조우,renDev는 취업 이전 포트폴리오 개발 프로젝트를 함께할 팀원을 구하는 서비스로, 예약·매칭·채팅·화상통화 등을 경헙할 수 있습니다 🥸
