@@ -1,7 +1,7 @@
 <a align="center" href="https://rendev99.com">![KakaoTalk_Photo_2022-08-01-20-41-56](https://user-images.githubusercontent.com/103410051/182140573-62a62e72-15f0-4ab4-8297-2f082b8af344.png)</a>
 <br/>
 ***
-사람과 아이디어의 조우,renDev는 취업 이전 포트폴리오 개발 프로젝트를 함께할 팀원을 구하는 서비스로, 예약·매칭·채팅·화상통화 등을 경헙할 수 있습니다 🥸
+사람과 아이디어의 조우,renDev는 취업 이전 포트폴리오 개발 프로젝트를 함께할 팀원을 구하는 서비스로, 예약·매칭·채팅·화상통화 등을 경험할 수 있습니다 🥸
 * 팀 구성 :  
     -  Front-end(React) 2명 - 이천희, 유승연
     -  Back-end(Node.js) 4명 - 우재영, 유승재, 김주혁, 윤형진
