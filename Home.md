@@ -10,7 +10,7 @@
 * 진행 기간 : 22.06.24 - 22.08.05
 * Github repository
     -  Front-end : [https://github.com/Hanghae-Realwork/front-end](https://github.com/Hanghae-Realwork/front-end)
-    -  Back-end : [https://github.com/Hanghae-Realwork/back-end](https://github.com/Hanghae-Realwork/back-end)
+    -  Back-end : [https://github.com/jerryjudymary/renDevSQL](https://github.com/jerryjudymary/renDevSQL)
 * renDev 사이트 : [https://rendev99.com](https://rendev99.com/)
 * renDev 소개 영상 :  
 
