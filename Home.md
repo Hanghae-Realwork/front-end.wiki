@@ -12,8 +12,8 @@
     -  Front-end : [https://github.com/Hanghae-Realwork/front-end](https://github.com/Hanghae-Realwork/front-end)
     -  Back-end : [https://github.com/jerryjudymary/renDevSQL](https://github.com/jerryjudymary/renDevSQL)
 * renDev 사이트 : [https://rendev99.com](https://rendev99.com/)
+* renDev 팀 노션 : [https://bubble-dove-10c.notion.site/renDev](https://bubble-dove-10c.notion.site/renDev-7-B-2-4ff257b005c74b59a4ab1c52a0e69c79)
 * renDev 소개 영상 :  
-
 <br/>
 
 ## 👩🏾‍💻🧑🏼‍💻 프론트엔드 팀원 소개
